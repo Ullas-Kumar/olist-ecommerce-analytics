@@ -1,6 +1,5 @@
 # Olist E-Commerce Analytics
 
-**▶ Live app:** _add your Streamlit Cloud link here after deploying_
 
 End-to-end analysis of ~100,000 orders from Olist, a Brazilian online marketplace: SQL data modelling,
 exploratory analysis, customer segmentation, a **leakage-free late-delivery prediction model** with SHAP
