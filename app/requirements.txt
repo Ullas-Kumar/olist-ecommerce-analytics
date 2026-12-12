@@ -1,0 +1,11 @@
+# Dependencies for the deployed Streamlit app only (Streamlit Cloud reads this file
+# because it sits next to streamlit_app.py). Versions are pinned to match the ones the
+# saved models were trained with, so joblib can load them.
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+xgboost==3.4.1
+shap==0.54.1
+joblib==1.6.0
+plotly==7.2.0
