@@ -1,0 +1,22 @@
+# Raw data (Olist licence CC BY-NC-SA 4.0: do not redistribute)
+data/*
+!data/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+kaggle.json
+.env
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local tool settings
+.claude/
